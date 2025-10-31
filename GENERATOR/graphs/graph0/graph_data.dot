@@ -1,0 +1,17 @@
+digraph G {
+	rankdir=LR;
+	node[fontsize=9, shape=box, width=0.7, height=0.4, style=filled, fontname="Arial"];
+	edge[color="#B22222"]
+
+	n0 [label="free = 4", fillcolor="#FFCCCC", color="#B22222"]
+	n1 [label="1", fillcolor="#FFCCCC", color="#B22222"]
+	n2 [label="2", fillcolor="#FFCCCC", color="#B22222"]
+	n3 [label="3", fillcolor="#FFCCCC", color="#B22222"]
+	n4 [label="0"]
+	n5 [label="0"]
+	n6 [label="0"]
+	n7 [label="0"]
+
+	n0 -> n1 -> n2 -> n3 -> n4 -> n5 -> n6 -> n7 [style=invis];
+
+}

@@ -1,0 +1,24 @@
+digraph G {
+	rankdir=LR;
+	node[fontsize=9, shape=box, width=0.7, height=0.4, style=filled, fontname="Arial"];
+	edge[color="#006400"]
+
+	n0 [label="head = 1", fillcolor="#CCFFCC", color="#006400"]
+	n1 [label="2", fillcolor="#CCFFCC", color="#006400"]
+	n2 [label="3", fillcolor="#CCFFCC", color="#006400"]
+	n3 [label="0", fillcolor="#CCFFCC", color="#006400"]
+	n4 [label="5"]
+	n5 [label="6"]
+	n6 [label="7"]
+	n7 [label="0"]
+
+	n0 -> n1 -> n2 -> n3 -> n4 -> n5 -> n6 -> n7 [style=invis];
+
+	n1 -> n2 [constraint=false];
+	n2 -> n3 [constraint=false];
+
+	edge[label="free", fontsize="10", fontcolor="#B22222", color="#B22222"]
+	n4 -> n5 [constraint=false];
+	n5 -> n6 [constraint=false];
+	n6 -> n7 [constraint=false];
+}
